@@ -1,0 +1,57 @@
+/*--------------------------------------------------------------
+# Fonts
+--------------------------------------------------------------*/
+:root {
+  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Josefin Sans", sans-serif;
+  --nav-font: "Poppins", sans-serif;
+}
+
+/*--------------------------------------------------------------
+# Global Colors - FNQ Auto Air Palette
+--------------------------------------------------------------*/
+:root {
+  --background-color: #f6f7f9;       /* Light gray background */
+  --default-color: #262c80;          /* Dark blue text */
+  --heading-color: #262c80;          /* Dark blue for headings */
+  --accent-color: #17a2dc;           /* Primary FNQ blue */
+  --surface-color: #ffffff;           /* White for surfaces / boxes */
+  --contrast-color: #ffffff;          /* Text contrast for accent/dark bg */
+  --text-color: #333333;              /* Paragraph / body text dark gray */
+}
+
+/*--------------------------------------------------------------
+# Navigation Menu Colors
+--------------------------------------------------------------*/
+:root {
+  --nav-color: rgba(38, 44, 128, 0.85);   /* Dark blue for nav links */
+  --nav-hover-color: #17a2dc;             /* Primary blue on hover */
+  --nav-mobile-background-color: #ffffff; /* White mobile nav background */
+  --nav-dropdown-background-color: #ffffff;
+  --nav-dropdown-color: #262c80;          /* Dark blue dropdown links */
+  --nav-dropdown-hover-color: #17a2dc;    /* Hover color for dropdown links */
+}
+
+/*--------------------------------------------------------------
+# Section Presets
+--------------------------------------------------------------*/
+.light-background {
+  --background-color: #f6f7f9; /* Light gray background */
+  --surface-color: #ffffff;    /* White surfaces */
+}
+
+.dark-background {
+  --background-color: #262c80; /* Dark blue section */
+  --default-color: #ffffff;    /* White text */
+  --heading-color: #ffffff;
+  --accent-color: #17a2dc;     /* FNQ blue accent */
+  --surface-color: #171c35;    /* Slightly darker for boxed elements */
+  --contrast-color: #ffffff;   /* White text for contrast */
+}
+
+/*--------------------------------------------------------------
+# Other Global Settings
+--------------------------------------------------------------*/
+:root {
+  scroll-behavior: smooth; /* Smooth scroll across the site */
+}

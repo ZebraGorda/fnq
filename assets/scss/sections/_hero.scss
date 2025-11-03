@@ -1,0 +1,94 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh; // Make hero tall enough
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+
+  // Background image with gradient overlay
+  background-image: 
+    linear-gradient(rgba(23, 162, 220, 0.3), rgba(23, 162, 220, 0.6)),
+    url('https://icemangroup.com.au/wp-content/uploads/2025/11/refrigeration.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.85); // semi-transparent white rectangle
+    padding: 40px 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 100%; // ensure it shrinks on small screens
+    box-sizing: border-box;
+
+    .hero-title {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--heading-color);
+      margin-bottom: 20px;
+
+      @media (max-width: 992px) { font-size: 40px; }
+      @media (max-width: 768px) { font-size: 36px; }
+      @media (max-width: 576px) { font-size: 32px; }
+    }
+
+    .hero-description {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+
+      @media (max-width: 768px) { font-size: 16px; margin-bottom: 24px; }
+      @media (max-width: 576px) { font-size: 15px; margin-bottom: 20px; }
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+
+      @media (max-width: 576px) {
+        flex-direction: column;
+        align-items: stretch; // buttons stretch full width
+        gap: 12px;
+      }
+
+      .btn-primary {
+        background: var(--accent-color);
+        color: var(--contrast-color);
+        padding: 16px 32px;
+        border-radius: 8px;
+        font-weight: 500;
+        font-size: 16px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s;
+        width: auto; // desktop default
+
+        i {
+          margin-left: 8px;
+          transition: transform 0.3s;
+        }
+
+        &:hover {
+          transform: translateY(-2px);
+        }
+
+        @media (max-width: 576px) {
+          width: 100%;      // full width on mobile
+          padding: 14px 0;  // vertical padding
+          font-size: 15px;  // slightly smaller text
+          justify-content: center;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 992px) { padding: 60px 0; }
+  @media (max-width: 768px) { padding: 40px 0; }
+  @media (max-width: 576px) { padding: 30px 0; }
+}

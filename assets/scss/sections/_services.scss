@@ -1,0 +1,231 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Services Section
+--------------------------------------------------------------*/
+.services {
+  background-color: color-mix(in srgb, var(--default-color), transparent 98%);
+  padding: 60px 0;
+
+  .services-intro {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+
+    h2 {
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--heading-color);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+
+      @media (max-width: 768px) {
+        font-size: 28px;
+      }
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: color-mix(in srgb, var(--default-color), transparent 20%);
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 992px) {
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+
+      .col-lg-4 {
+        margin-top: 24px;
+      }
+    }
+  }
+
+  /* Get a Quote Button */
+  .btn-consultation {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border: 2px solid var(--accent-color);
+    transition: all 0.25s ease-in-out;
+    text-align: center;
+
+    &:hover {
+      background-color: color-mix(in srgb, var(--accent-color), black 10%);
+      border-color: color-mix(in srgb, var(--accent-color), black 10%);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 992px) {
+      width: 100%;
+    }
+  }
+
+  /* --- Service Card Styling --- */
+  
+  /* --- Service Item Styling --- */
+  .service-list {
+    margin-top: 20px;
+
+    .service-item {
+      background-color: #ffffff;
+      border: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+      border-radius: 10px;
+      padding: 32px 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease-in-out;
+
+      &:hover {
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        transform: translateY(-4px);
+
+        i {
+          background-color: var(--accent-color);
+          color: var(--contrast-color);
+        }
+
+        h3 {
+          color: var(--accent-color);
+        }
+      }
+
+      i {
+        width: 60px;
+        height: 60px;
+        background-color: color-mix(in srgb, var(--accent-color), transparent 85%);
+        color: var(--accent-color);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        margin-bottom: 20px;
+        transition: all 0.3s ease-in-out;
+      }
+
+      h3 {
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--heading-color);
+        margin-bottom: 12px;
+        letter-spacing: -0.01em;
+      }
+
+      p {
+        font-size: 15px;
+        color: color-mix(in srgb, var(--default-color), transparent 20%);
+        line-height: 1.6;
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  /* CTA Section (unchanged) */
+  .cta-section {
+    margin-top: 48px;
+    background-color: var(--surface-color);
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+    border-radius: 6px;
+    padding: 40px;
+
+    @media (max-width: 992px) {
+      padding: 32px 24px;
+      margin-top: 40px;
+    }
+  }
+
+  .cta-content {
+    h3 {
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--heading-color);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+
+      @media (max-width: 768px) {
+        font-size: 24px;
+      }
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: color-mix(in srgb, var(--default-color), transparent 20%);
+      margin-bottom: 28px;
+    }
+  }
+
+  .cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @media (max-width: 992px) {
+      margin-top: 24px;
+      flex-direction: row;
+      justify-content: flex-start;
+    }
+
+    @media (max-width: 576px) {
+      flex-direction: column;
+    }
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border: 2px solid var(--accent-color);
+    transition: all 0.25s ease-in-out;
+    text-align: center;
+
+    &:hover {
+      background-color: color-mix(in srgb, var(--accent-color), black 10%);
+      border-color: color-mix(in srgb, var(--accent-color), black 10%);
+      color: var(--contrast-color);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 576px) {
+      width: 100%;
+    }
+  }
+
+  .btn-secondary {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: transparent;
+    color: var(--accent-color);
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border: 2px solid var(--accent-color);
+    transition: all 0.25s ease-in-out;
+    text-align: center;
+
+    &:hover {
+      background-color: var(--accent-color);
+      color: var(--contrast-color);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 576px) {
+      width: 100%;
+    }
+  }
+}
